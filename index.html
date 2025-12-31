@@ -1,0 +1,1747 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Ayesha ❤️ - My Heartfelt Message</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #fff0f5, #e6f2ff);
+            color: #333;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+        
+        .page {
+            display: none;
+            min-height: 100vh;
+            position: relative;
+            opacity: 0;
+            transition: opacity 0.8s ease;
+        }
+        
+        .page.active {
+            display: block;
+            opacity: 1;
+            animation: fadeIn 0.8s ease forwards;
+        }
+        
+        .page-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        /* Floating Hearts Animation */
+        .floating-hearts {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+            z-index: -1;
+        }
+        
+        .heart {
+            position: absolute;
+            color: #ff4081;
+            font-size: 24px;
+            opacity: 0.7;
+            animation: floatUp 15s linear infinite;
+        }
+        
+        /* Page 1 - Welcome (VERY LONG) */
+        .welcome-page {
+            background: linear-gradient(135deg, #ffeff6, #e6f7ff);
+        }
+        
+        .welcome-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 100px 20px;
+        }
+        
+        .title {
+            font-family: 'Dancing Script', cursive;
+            font-size: 5rem;
+            color: #e91e63;
+            margin-bottom: 30px;
+            text-shadow: 3px 3px 5px rgba(0,0,0,0.1);
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        .subtitle {
+            font-size: 1.8rem;
+            color: #6a11cb;
+            margin-bottom: 60px;
+            max-width: 900px;
+            line-height: 1.8;
+            font-weight: 300;
+        }
+        
+        .start-btn {
+            background: linear-gradient(45deg, #6a11cb, #2575fc);
+            color: white;
+            border: none;
+            padding: 22px 50px;
+            font-size: 1.5rem;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 25px rgba(106, 17, 203, 0.4);
+            margin-top: 40px;
+            margin-bottom: 100px;
+        }
+        
+        .start-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(106, 17, 203, 0.5);
+        }
+        
+        /* LONG CONTENT SECTIONS */
+        .long-section {
+            padding: 80px 0;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .section-title {
+            font-size: 2.5rem;
+            color: #e91e63;
+            margin-bottom: 40px;
+            text-align: center;
+            font-family: 'Dancing Script', cursive;
+        }
+        
+        .section-text {
+            font-size: 1.4rem;
+            line-height: 1.9;
+            color: #555;
+            margin-bottom: 30px;
+            text-align: justify;
+        }
+        
+        .highlight {
+            color: #6a11cb;
+            font-weight: 600;
+            background: rgba(106, 17, 203, 0.1);
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+        
+        .emoji {
+            font-size: 1.8rem;
+            margin: 0 5px;
+        }
+        
+        /* Page 2 - Thank You (VERY LONG) */
+        .thank-you-page {
+            background: linear-gradient(135deg, #fef0f5, #f0f8ff);
+        }
+        
+        .message-box {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 25px;
+            padding: 60px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+            max-width: 1000px;
+            margin: 0 auto 80px;
+            position: relative;
+            overflow: hidden;
+            border: 3px solid #ffccd5;
+        }
+        
+        .message-box:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 10px;
+            background: linear-gradient(90deg, #ff6b8b, #ffcc00, #6a11cb);
+        }
+        
+        .message-title {
+            color: #e91e63;
+            font-size: 3.5rem;
+            margin-bottom: 40px;
+            font-family: 'Dancing Script', cursive;
+            text-align: center;
+        }
+        
+        .message-text {
+            font-size: 1.5rem;
+            line-height: 2;
+            color: #555;
+            margin-bottom: 35px;
+            text-align: left;
+        }
+        
+        .next-btn {
+            background: linear-gradient(45deg, #ff6b8b, #ffcc00);
+            color: white;
+            border: none;
+            padding: 18px 45px;
+            font-size: 1.3rem;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin: 60px auto 100px;
+            display: block;
+            box-shadow: 0 10px 25px rgba(255, 107, 139, 0.4);
+        }
+        
+        .next-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 30px rgba(255, 107, 139, 0.5);
+        }
+        
+        /* Interactive Heart Button */
+        .interactive-section {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 25px;
+            padding: 50px;
+            margin: 60px auto;
+            max-width: 800px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+        
+        .interactive-heart {
+            width: 150px;
+            height: 150px;
+            background: linear-gradient(45deg, #ff4081, #e91e63);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 40px auto;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 60px;
+            color: white;
+            box-shadow: 0 15px 30px rgba(255, 64, 129, 0.4);
+        }
+        
+        .interactive-heart:hover {
+            transform: scale(1.2) rotate(10deg);
+            background: linear-gradient(45deg, #e91e63, #c2185b);
+        }
+        
+        /* Page 3 - Sorry (VERY LONG) */
+        .sorry-page {
+            background: linear-gradient(135deg, #fff8f8, #f9f0ff);
+        }
+        
+        .sorry-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 50px;
+            margin: 60px 0;
+        }
+        
+        .sorry-card {
+            background: white;
+            border-radius: 25px;
+            padding: 40px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+            border-top: 12px solid #ff6b8b;
+            cursor: pointer;
+            min-height: 350px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        
+        .sorry-card:hover {
+            transform: translateY(-15px) scale(1.05);
+        }
+        
+        .sorry-icon {
+            font-size: 4rem;
+            color: #ff6b8b;
+            margin-bottom: 30px;
+        }
+        
+        .sorry-title {
+            color: #e91e63;
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+        }
+        
+        .sorry-text {
+            color: #666;
+            line-height: 1.8;
+            font-size: 1.3rem;
+        }
+        
+        /* Page 4 - Importance (VERY LONG) */
+        .importance-page {
+            background: linear-gradient(135deg, #f0f8ff, #fff0f5);
+        }
+        
+        .importance-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 50px;
+            margin: 60px 0;
+        }
+        
+        .importance-card {
+            background: white;
+            border-radius: 25px;
+            padding: 40px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+            cursor: pointer;
+            min-height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        
+        .importance-card:hover {
+            transform: translateY(-15px) rotate(3deg);
+        }
+        
+        .importance-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 8px;
+            background: linear-gradient(90deg, #6a11cb, #2575fc);
+        }
+        
+        .importance-icon {
+            font-size: 5rem;
+            color: #6a11cb;
+            margin-bottom: 30px;
+        }
+        
+        .importance-title {
+            color: #e91e63;
+            font-size: 2.2rem;
+            margin-bottom: 25px;
+        }
+        
+        /* Love Meter */
+        .love-meter-container {
+            background: white;
+            border-radius: 25px;
+            padding: 50px;
+            max-width: 800px;
+            margin: 80px auto;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        
+        .love-meter {
+            width: 100%;
+            height: 40px;
+            background: #eee;
+            border-radius: 20px;
+            margin: 30px 0;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .love-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #ff6b8b, #e91e63);
+            border-radius: 20px;
+            width: 0%;
+            transition: width 1s ease;
+        }
+        
+        .meter-text {
+            font-size: 1.5rem;
+            color: #666;
+            margin-top: 20px;
+        }
+        
+        .fill-btn {
+            background: #6a11cb;
+            color: white;
+            border: none;
+            padding: 15px 35px;
+            border-radius: 30px;
+            cursor: pointer;
+            margin: 15px;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+        }
+        
+        .fill-btn:hover {
+            background: #2575fc;
+            transform: scale(1.1);
+        }
+        
+        /* Page 5 - Cake Ceremony (VERY LONG) */
+        .cake-page {
+            background: linear-gradient(135deg, #fff9f0, #f0fff4);
+        }
+        
+        .cake-container {
+            position: relative;
+            margin: 80px auto;
+            width: 400px;
+            height: 300px;
+        }
+        
+        .cake {
+            width: 100%;
+            height: 100%;
+            position: relative;
+            margin: 0 auto;
+        }
+        
+        .cake-layer {
+            position: absolute;
+            border-radius: 15px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .layer-bottom {
+            width: 320px;
+            height: 100px;
+            background: linear-gradient(45deg, #ffccd5, #ff8fab);
+            bottom: 0;
+            z-index: 1;
+        }
+        
+        .layer-middle {
+            width: 260px;
+            height: 90px;
+            background: linear-gradient(45deg, #ffb3c6, #ff758f);
+            bottom: 90px;
+            z-index: 2;
+        }
+        
+        .layer-top {
+            width: 200px;
+            height: 80px;
+            background: linear-gradient(45deg, #ff8fab, #ff477e);
+            bottom: 170px;
+            z-index: 3;
+        }
+        
+        .candle {
+            position: absolute;
+            width: 15px;
+            height: 60px;
+            background: #ffcc00;
+            border-radius: 8px;
+            bottom: 240px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 4;
+        }
+        
+        .flame {
+            position: absolute;
+            width: 30px;
+            height: 45px;
+            background: #ff9900;
+            border-radius: 50% 50% 20% 20%;
+            bottom: 300px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 5;
+            animation: flicker 0.5s infinite alternate;
+        }
+        
+        /* KNIFE for cutting */
+        .knife-container {
+            position: absolute;
+            top: 50%;
+            right: -70px;
+            transform: translateY(-50%);
+            z-index: 10;
+            cursor: grab;
+        }
+        
+        .knife {
+            width: 120px;
+            height: 25px;
+            background: linear-gradient(90deg, #aaa, #fff);
+            border-radius: 8px;
+            position: relative;
+            transform: rotate(45deg);
+        }
+        
+        .knife-handle {
+            width: 50px;
+            height: 40px;
+            background: #8B4513;
+            border-radius: 8px;
+            position: absolute;
+            right: -40px;
+            top: -7px;
+        }
+        
+        .knife-blade {
+            width: 80px;
+            height: 100%;
+            background: linear-gradient(90deg, #ccc, #fff);
+            border-radius: 8px 0 0 8px;
+        }
+        
+        .cut-line {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            width: 5px;
+            height: 100%;
+            background: rgba(255, 0, 0, 0.7);
+            transform: translateX(-50%);
+            display: none;
+            z-index: 6;
+        }
+        
+        .cake-message {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 25px;
+            padding: 50px;
+            max-width: 900px;
+            margin: 80px auto;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            border: 3px solid #ffccd5;
+        }
+        
+        .cut-instructions {
+            background: #fff9c4;
+            padding: 25px;
+            border-radius: 15px;
+            margin: 30px 0;
+            font-size: 1.4rem;
+            color: #5d4037;
+            text-align: center;
+            border: 2px dashed #ffb300;
+        }
+        
+        /* Page 6 - Final Message (VERY LONG) */
+        .final-page {
+            background: linear-gradient(135deg, #fff0f5, #e6f7ff);
+        }
+        
+        .final-message {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 30px;
+            padding: 80px;
+            max-width: 1000px;
+            margin: 0 auto;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+            border: 4px solid #ffccd5;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .final-title {
+            color: #e91e63;
+            font-size: 4.5rem;
+            margin-bottom: 50px;
+            font-family: 'Dancing Script', cursive;
+            text-align: center;
+        }
+        
+        .final-text {
+            font-size: 1.6rem;
+            line-height: 2;
+            color: #555;
+            margin-bottom: 40px;
+        }
+        
+        .memory-box {
+            background: #f3e5f5;
+            border-radius: 20px;
+            padding: 40px;
+            margin: 50px 0;
+            border: 3px dashed #ba68c8;
+        }
+        
+        .memory-title {
+            color: #7b1fa2;
+            font-size: 2.2rem;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+        
+        .memory-input {
+            width: 100%;
+            padding: 25px;
+            border: 3px solid #ba68c8;
+            border-radius: 15px;
+            font-size: 1.3rem;
+            margin: 20px 0;
+            resize: vertical;
+            min-height: 150px;
+        }
+        
+        .save-memory-btn {
+            background: linear-gradient(45deg, #7b1fa2, #ba68c8);
+            color: white;
+            border: none;
+            padding: 18px 45px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 1.3rem;
+            transition: all 0.3s ease;
+            display: block;
+            margin: 30px auto;
+        }
+        
+        .save-memory-btn:hover {
+            transform: scale(1.05);
+        }
+        
+        .restart-btn {
+            background: linear-gradient(45deg, #6a11cb, #2575fc);
+            color: white;
+            border: none;
+            padding: 22px 50px;
+            font-size: 1.5rem;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin: 80px auto;
+            display: block;
+            box-shadow: 0 15px 30px rgba(106, 17, 203, 0.4);
+        }
+        
+        .restart-btn:hover {
+            transform: scale(1.05);
+        }
+        
+        /* Navigation Buttons (FIXED POSITION - ALWAYS VISIBLE) */
+        .nav-buttons {
+            position: fixed;
+            bottom: 40px;
+            right: 40px;
+            z-index: 1000;
+            display: flex;
+            gap: 20px;
+        }
+        
+        .nav-btn {
+            width: 60px;
+            height: 60px;
+            background: rgba(233, 30, 99, 0.9);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            font-size: 24px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .nav-btn:hover {
+            background: #c2185b;
+            transform: scale(1.1);
+        }
+        
+        .page-indicator {
+            position: fixed;
+            top: 40px;
+            right: 40px;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 15px 25px;
+            border-radius: 30px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            font-size: 1.2rem;
+            color: #e91e63;
+            z-index: 1000;
+        }
+        
+        /* MUSIC SECTION - AT THE END OF EACH PAGE */
+        .music-section {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 25px;
+            padding: 50px;
+            max-width: 800px;
+            margin: 100px auto;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            border: 3px solid #ffccd5;
+        }
+        
+        .music-title {
+            color: #e91e63;
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            font-family: 'Dancing Script', cursive;
+        }
+        
+        .music-subtitle {
+            color: #666;
+            font-size: 1.3rem;
+            margin-bottom: 40px;
+            line-height: 1.8;
+        }
+        
+        .youtube-player {
+            width: 100%;
+            border-radius: 15px;
+            overflow: hidden;
+            margin-top: 30px;
+        }
+        
+        /* Animations */
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-25px); }
+        }
+        
+        @keyframes floatUp {
+            0% { 
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 0;
+            }
+            10% { opacity: 0.7; }
+            90% { opacity: 0.7; }
+            100% { 
+                transform: translateY(-100px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+        
+        @keyframes flicker {
+            0%, 100% { transform: translateX(-50%) scale(1); }
+            50% { transform: translateX(-50%) scale(1.2); }
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        @keyframes cutAnimation {
+            0% { transform: translateX(-50%) scaleY(1); }
+            100% { transform: translateX(-50%) scaleY(0); }
+        }
+        
+        .fade-in {
+            opacity: 0;
+            animation: fadeIn 1s ease forwards;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .title { font-size: 3.5rem; }
+            .subtitle { font-size: 1.4rem; }
+            .message-title { font-size: 2.8rem; }
+            .message-text { font-size: 1.3rem; }
+            .final-title { font-size: 3.2rem; }
+            .final-text { font-size: 1.4rem; }
+            .nav-buttons {
+                bottom: 20px;
+                right: 20px;
+            }
+            .page-indicator {
+                top: 20px;
+                right: 20px;
+                font-size: 1rem;
+                padding: 10px 20px;
+            }
+            .cake-container {
+                width: 300px;
+                height: 250px;
+            }
+            .message-box, .final-message {
+                padding: 40px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .title { font-size: 2.8rem; }
+            .subtitle { font-size: 1.2rem; }
+            .message-box, .final-message { padding: 30px; }
+            .cake-container { width: 250px; height: 200px; }
+            .nav-buttons {
+                bottom: 15px;
+                right: 15px;
+            }
+            .nav-btn {
+                width: 50px;
+                height: 50px;
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Buttons (ALWAYS VISIBLE) -->
+    <div class="page-indicator" id="pageIndicator">
+        Page 1 of 6
+    </div>
+    
+    <div class="nav-buttons">
+        <button class="nav-btn" onclick="prevPage()" id="prevBtn">
+            <i class="fas fa-arrow-left"></i>
+        </button>
+        <button class="nav-btn" onclick="nextPage()" id="nextBtn">
+            <i class="fas fa-arrow-right"></i>
+        </button>
+    </div>
+
+    <!-- Floating Hearts -->
+    <div class="floating-hearts" id="heartsContainer"></div>
+
+    <!-- Page 1: Welcome (VERY LONG) -->
+    <section class="page active welcome-page" id="page1">
+        <div class="page-content">
+            <div class="welcome-container">
+                <h1 class="title fade-in">For My Dearest Ayesha ❤️</h1>
+                <p class="subtitle fade-in">This website is my heart speaking to you. Every word, every animation, every moment here is dedicated to you and the beautiful bond we share.</p>
+                <button class="start-btn fade-in" onclick="nextPage()">
+                    Open My Heart <i class="fas fa-heart"></i>
+                </button>
+            </div>
+           <!-- LONG CONTENT SECTION 1 -->
+            <div class="long-section fade-in">
+                <h2 class="section-title">Why This Website?</h2>
+                <p class="section-text">
+                    Sometimes words are not enough to express what the heart feels. That's why I created this interactive space - to show you in ways that words cannot capture how much you mean to me.
+                </p>
+                <p class="section-text">
+                    Every page here represents a different aspect of our relationship. From gratitude to apologies, from promises to dreams - it's all here, woven together with love and sincerity.
+                </p>
+                <p class="section-text">
+                    As you navigate through these pages, remember that each element, each animation, each word was created with you in mind. This is not just a website - it's a piece of my heart, digitalized for you.
+                </p>
+            </div>
+            
+            <!-- LONG CONTENT SECTION 2 -->
+            <div class="long-section fade-in">
+                <h2 class="section-title">My Promise</h2>
+                <p class="section-text">
+                    I promise that no matter what happens, I will always cherish what we have. I promise to work on my flaws, to be better, to understand you more, and to love you more deeply with each passing day.
+                </p>
+                <p class="section-text">
+                    Our journey may have ups and downs, but my commitment to you remains constant. You are the most important person in my life, and I want to build a beautiful future with you.
+                </p>
+                <p class="section-text">
+                    This website is just the beginning. It's my way of showing you that I'm willing to put in effort, to create something special, to make you feel loved and appreciated in ways you deserve.
+                </p>
+            </div>
+            
+            <!-- MUSIC AT THE END OF PAGE 1 -->
+            <div class="music-section fade-in">
+                <h2 class="music-title">Our Special Song</h2>
+                <p class="music-subtitle">
+                    This song reminds me of the simple, pure, and beautiful moments we share. Whenever I hear it, I think of you and the happiness you bring to my life.
+                </p>
+                <div class="youtube-player">
+                    <iframe
+                        width="100%"
+                        height="200"
+                        src="https://www.youtube.com/embed/P2r7LoytBfo"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <p style="margin-top: 30px; color: #666; font-size: 1.2rem;">
+                    <i class="fas fa-music"></i> The song will play as you continue through the pages...
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 2: Thank You (VERY LONG) -->
+    <section class="page thank-you-page" id="page2">
+        <div class="page-content">
+            <div class="message-box fade-in">
+                <h2 class="message-title">Thank You For 2025</h2>
+                <p class="message-text">
+                    Ayesha, as I sit down to write this, my heart is filled with so much gratitude for you. 2025 has been a year of growth, understanding, and deepening connection between us, and I owe so much of that to you.
+                </p>
+                <p class="message-text">
+                    Thank you for being my <span class="highlight">safe space</span> - the one person I can be completely myself with, without any masks or pretenses. Thank you for listening to me, not just with your ears but with your heart. Thank you for understanding my silences as much as my words.
+                </p>
+                <p class="message-text">
+                    You have this incredible ability to see through my walls and reach the real me. When I'm confused, you bring clarity. When I'm lost, you are my compass. When I'm broken, you are my healing.
+                </p>
+                <p class="message-text">
+                    Every conversation with you, no matter how trivial it may seem, leaves me feeling understood and valued. You don't just hear me; you listen. You don't just respond; you understand. You don't just exist in my life; you enrich it.
+                </p>
+            </div>
+            
+            <!-- Interactive Heart Section -->
+            <div class="interactive-section fade-in">
+                <h2 style="color: #e91e63; font-size: 2.5rem; margin-bottom: 30px;">Click This Heart</h2>
+                <p style="font-size: 1.4rem; color: #666; margin-bottom: 30px;">
+                    This heart represents my gratitude. Click it to see how much your presence means to me.
+                </p>
+                <div class="interactive-heart" onclick="heartClicked()" id="interactiveHeart">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <p id="heartMessage" style="text-align: center; color: #e91e63; font-style: italic; margin-top: 30px; font-size: 1.5rem;">
+                    Your click will make my heart beat faster ❤️
+                </p>
+            </div>
+                  <!-- More Content -->
+            <div class="long-section fade-in">
+                <h2 class="section-title">What Your Patience Means</h2>
+                <p class="section-text">
+                    Your patience with me is something I will never take for granted. I know I can be difficult sometimes - lost in my thoughts, overwhelmed by emotions, or just being stubborn. Yet, you wait. You understand. You give me space when I need it and presence when I crave it.
+                </p>
+                <p class="section-text">
+                    That patience has taught me more about love than any words ever could. It has shown me that true connection isn't about perfection; it's about acceptance. It's about seeing someone's flaws and choosing to love them anyway.
+                </p>
+                <p class="section-text">
+                    Every time you've been patient with me, you've built another brick in the foundation of our relationship. Every understanding glance, every forgiving smile, every moment of patience has strengthened what we have.
+                </p>
+            </div>
+            
+            <!-- MUSIC AT THE END OF PAGE 2 -->
+            <div class="music-section fade-in">
+                <h2 class="music-title">Music of Gratitude</h2>
+                <p class="music-subtitle">
+                    As you listen to this song, know that every note carries my gratitude for you. Every melody is a thank you for being you.
+                </p>
+                <div class="youtube-player">
+                    <iframe
+                        width="100%"
+                        height="200"
+                        src="https://www.youtube.com/embed/P2r7LoytBfo"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <button class="next-btn" onclick="nextPage()">
+                    Continue to My Apology <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 3: Sorry (VERY LONG) -->
+    <section class="page sorry-page" id="page3">
+        <div class="page-content">
+            <h1 class="message-title fade-in">I'm Sorry</h1>
+            <p class="subtitle fade-in" style="text-align: center; margin-bottom: 60px;">For all the times my words or actions hurt you</p>
+            
+            <div class="sorry-container">
+                <div class="sorry-card fade-in" onclick="forgiveCard(1)">
+                    <div class="sorry-icon">
+                        <i class="fas fa-angry"></i>
+                    </div>
+                    <h3 class="sorry-title">For Getting Angry</h3>
+                    <p class="sorry-text">
+                        I'm deeply sorry for the times I let my anger get the better of me. I know that when I get angry, it creates distance between us and hurts the bond we share. My anger is never about you; it's about my own frustrations and inability to handle situations better.
+                    </p>
+                    <p class="forgive-text" style="color: #4CAF50; margin-top: 20px; display: none; font-size: 1.3rem;" id="forgive1">
+                        <i class="fas fa-check-circle"></i> Thank you for understanding my struggle
+                    </p>
+                </div>
+                
+                <div class="sorry-card fade-in" onclick="forgiveCard(2)">
+                    <div class="sorry-icon">
+                        <i class="fas fa-fist-raised"></i>
+                    </div>
+                    <h3 class="sorry-title">For Unnecessary Arguments</h3>
+                    <p class="sorry-text">
+                        I regret every argument that didn't need to happen. So many times, I've picked fights over trivial matters, letting my ego speak instead of my heart. Arguments drain the beauty from our connection, and I'm working hard to choose understanding over being right.
+                    </p>
+                    <p class="forgive-text" style="color: #4CAF50; margin-top: 20px; display: none; font-size: 1.3rem;" id="forgive2">
+                        <i class="fas fa-check-circle"></i> I'm learning to listen more
+                    </p>
+                </div>
+                
+                <div class="sorry-card fade-in" onclick="forgiveCard(3)">
+                    <div class="sorry-icon">
+                        <i class="fas fa-child"></i>
+                    </div>
+                    <h3 class="sorry-title">For My Childishness</h3>
+                    <p class="sorry-text">
+                        Yes, I admit there's still a lot of childishness in me. Sometimes I react like a child instead of responding like an adult. I'm aware of this flaw, and I'm consciously working on maturing emotionally. Your patience with my growth means everything to me.
+                    </p>
+                    <p class="forgive-text" style="color: #4CAF50; margin-top: 20px; display: none; font-size: 1.3rem;" id="forgive3">
+                        <i class="fas fa-check-circle"></i> Growing with you is my goal
+                    </p>
+                </div>
+            </div>
+            
+            <p id="forgiveAllMessage" style="color: #e91e63; font-size: 1.8rem; margin-top: 40px; display: none; text-align: center;">
+                <i class="fas fa-heart"></i> Your forgiveness heals my heart and strengthens our bond.
+            </p>
+            
+            <!-- Long Reflection Section -->
+            <div class="long-section fade-in">
+                <h2 class="section-title">My Commitment to Change</h2>
+                <p class="section-text">
+                    These apologies are not just words; they are commitments. I am actively working on becoming a better person for you and for us. Every day, I reflect on my actions and strive to be more understanding, more patient, and more loving.
+                </p>
+                <p class="section-text">
+                    I'm learning to pause before reacting, to think before speaking, and to consider your feelings before my own pride. This journey of growth is challenging, but knowing that I'm growing for you makes every effort worthwhile.
+                </p>
+                <p class="section-text">
+                    Your forgiveness doesn't mean I get to repeat my mistakes. It means I have the opportunity to do better, to be better, and to love better. And I promise to honor that opportunity with every fiber of my being.
+                </p>
+            </div>
+     <!-- MUSIC AT THE END OF PAGE 3 -->
+            <div class="music-section fade-in">
+                <h2 class="music-title">Music of Healing</h2>
+                <p class="music-subtitle">
+                    Let this music be a bridge between my apologies and your understanding. May it carry the sincerity of my words to your heart.
+                </p>
+                <div class="youtube-player">
+                    <iframe
+                        width="100%"
+                        height="200"
+                        src="https://www.youtube.com/embed/P2r7LoytBfo"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <button class="next-btn" onclick="nextPage()">
+                    Why You Mean So Much <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 4: Importance (VERY LONG) -->
+    <section class="page importance-page" id="page4">
+        <div class="page-content">
+            <h1 class="message-title fade-in">You Are My Everything</h1>
+            <p class="subtitle fade-in" style="text-align: center; margin-bottom: 60px;">This is not an exaggeration; it's my truth</p>
+            
+            <div class="importance-container">
+                <div class="importance-card fade-in" onclick="importanceCardClicked(1)">
+                    <div class="importance-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="importance-title">Complete Transparency</h3>
+                    <p class="sorry-text" style="font-size: 1.3rem;">
+                        With you, I have no secrets, no hidden corners of my heart. Everything I feel, everything I think, everything I am - I share with you willingly. You're the only person who sees me completely, without any filters or masks. This vulnerability with you is both terrifying and liberating, but most of all, it's authentic.
+                    </p>
+                </div>
+                
+                <div class="importance-card fade-in" onclick="importanceCardClicked(2)">
+                    <div class="importance-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h3 class="importance-title">Your Presence is Everything</h3>
+                    <p class="sorry-text" style="font-size: 1.3rem;">
+                        More than any achievement, any possession, any experience - your presence in my life matters most. Just knowing you exist, that you're somewhere in this world thinking of me, gives my life meaning and purpose. Your smile is my sunrise, your voice is my favorite melody, your existence is my greatest blessing.
+                    </p>
+                </div>
+                
+                <div class="importance-card fade-in" onclick="importanceCardClicked(3)">
+                    <div class="importance-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="importance-title">I'll Wait Forever</h3>
+                    <p class="sorry-text" style="font-size: 1.3rem;">
+                        Even when you're upset with me, even when there's distance between us, I'll wait. Not out of obligation, but because my heart finds its rhythm only when it's in sync with yours. Time spent waiting for you is not wasted; it's time spent loving you from a distance, believing in us, and growing in patience.
+                    </p>
+                </div>
+            </div>
+            
+            <!-- Love Meter -->
+            <div class="love-meter-container fade-in">
+                <h2 style="color: #e91e63; font-size: 2.5rem; margin-bottom: 30px;">How Much You Mean To Me</h2>
+                <p style="font-size: 1.4rem; color: #666; margin-bottom: 30px; text-align: center;">
+                    This meter represents what my words cannot fully express. Click the buttons to see how you fill every part of my being.
+                </p>
+                <div class="love-meter">
+                    <div class="love-fill" id="loveFill"></div>
+                </div>
+                <p class="meter-text" id="meterText">Your importance in my life cannot be measured, but let's try...</p>
+                <div style="margin-top: 40px;">
+                    <button class="fill-btn" onclick="fillLoveMeter(25)">You Matter</button>
+                    <button class="fill-btn" onclick="fillLoveMeter(50)">You're Special</button>
+                    <button class="fill-btn" onclick="fillLoveMeter(100)">You're Everything!</button>
+                </div>
+            </div>
+            
+            <!-- Long Reflection -->
+            <div class="long-section fade-in">
+                <h2 class="section-title">The Depth of My Feelings</h2>
+                <p class="section-text">
+                    Trying to explain how important you are to me feels like trying to describe the ocean to someone who has never seen water. The words exist, but they fail to capture the depth, the vastness, the power of what I feel.
+                </p>
+                <p class="section-text">
+                    You are not just important to me; you are essential. Like air to breathe, like water to drink, like light to see - you are not a luxury in my life; you are a necessity. My world makes sense because you're in it. My happiness has meaning because it's shared with you.
+                </p>
+                <p class="section-text">
+                    There are days when I sit and marvel at how one person can become so integral to another's existence. How your thoughts become my thoughts, your joys become my joys, your pains become my pains. This connection defies logic and transcends explanation.
+                </p>
+            </div>
+            
+            <!-- MUSIC AT THE END OF PAGE 4 -->
+            <div class="music-section fade-in">
+                <h2 class="music-title">Music of Love</h2>
+                <p class="music-subtitle">
+                    If my love had a sound, it would be this melody. If my heart could sing, it would sing this song for you.
+                </p>
+                <div class="youtube-player">
+                    <iframe
+                        width="100%"
+                        height="200"
+                        src="https://www.youtube.com/embed/P2r7LoytBfo"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <button class="next-btn" onclick="nextPage()">
+                    Let's Celebrate 2026! <i class="fas fa-birthday-cake"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 5: Cake Ceremony (VERY LONG) -->
+    <section class="page cake-page" id="page5">
+        <div class="page-content">
+            <h1 class="message-title fade-in">Let's Start 2026 Together!</h1>
+            <p class="subtitle fade-in" style="text-align: center; margin-bottom: 60px;">A new year, a new beginning, but the same us</p>
+            
+            <div class="cut-instructions fade-in">
+                <i class="fas fa-hand-point-up fa-2x" style="color: #e91e63; margin-bottom: 15px; display: block;"></i> 
+                <strong style="font-size: 1.6rem;">DRAG THE KNIFE TO CUT THE CAKE!</strong> 
+                <p style="margin-top: 15px; font-size: 1.3rem;">Click, hold, and drag the knife across the cake to symbolize our new beginning together.</p>
+            </div>
+<div class="cake-container fade-in">
+                <div class="cake">
+                    <div class="cake-layer layer-bottom"></div>
+                    <div class="cake-layer layer-middle"></div>
+                    <div class="cake-layer layer-top"></div>
+                    <div class="candle"></div>
+                    <div class="flame" id="flame"></div>
+                    <div class="cut-line" id="cutLine"></div>
+                    
+                    <!-- KNIFE for cutting -->
+                    <div class="knife-container" id="knifeContainer">
+                        <div class="knife" id="knife">
+                            <div class="knife-blade"></div>
+                            <div class="knife-handle"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="cake-message fade-in">
+                <h2 style="color: #e91e63; font-size: 2.5rem; text-align: center; margin-bottom: 40px;">Our New Beginning</h2>
+                <p class="message-text">
+                    Cutting this cake together symbolizes so much more than just starting a new year. It represents our commitment to face whatever comes together, to share both the sweet and challenging moments, and to build memories that will last a lifetime.
+                </p>
+                <p class="message-text">
+                    2026 is not just another year on the calendar; it's another chapter in our story. A story that I want to write with you, page by page, moment by moment. A story of growth, understanding, laughter, and love.
+                </p>
+                <p class="message-text">
+                    As we cut this virtual cake, I make you a promise: I will cherish every day of 2026 with you. I will be present in our moments, grateful for our connection, and committed to making our bond stronger with each passing day.
+                </p>
+                <p style="text-align: center; color: #e91e63; margin-top: 40px; font-size: 1.5rem; font-weight: bold;">
+                    <i class="fas fa-hand-scissors"></i> Go ahead, drag the knife and let's begin our journey into 2026!
+                </p>
+            </div>
+            
+            <div id="cakeCutMessage" style="display: none;">
+                <div style="background: linear-gradient(135deg, #d4edda, #c3e6cb); padding: 40px; border-radius: 25px; margin: 60px 0; text-align: center; border: 3px solid #155724;">
+                    <h3 style="color: #155724; font-size: 2.5rem; margin-bottom: 20px;">
+                        <i class="fas fa-check-circle"></i> Cake Successfully Cut!
+                    </h3>
+                    <p style="color: #155724; font-size: 1.5rem; line-height: 1.8;">
+                        Our new beginning has officially started! 2026 will be filled with beautiful moments, shared laughter, and growing love. Thank you for cutting this cake with me - it symbolizes our journey ahead.
+                    </p>
+                </div>
+            </div>
+            
+            <!-- Long Reflection -->
+            <div class="long-section fade-in">
+                <h2 class="section-title">What 2026 Holds For Us</h2>
+                <p class="section-text">
+                    As we stand at the threshold of a new year, I see endless possibilities for us. I see conversations that deepen our understanding, silences that strengthen our connection, and moments that become cherished memories.
+                </p>
+                <p class="section-text">
+                    I see us growing together - not just as individuals but as partners in this journey called life. I see us learning from each other, supporting each other's dreams, and being each other's safe haven in a sometimes chaotic world.
+                </p>
+                <p class="section-text">
+                    Most of all, I see love - not just as a feeling but as a choice we make every day. The choice to understand when we could argue, to forgive when we could hold grudges, to love when we could walk away.
+                </p>
+            </div>
+            
+            <!-- MUSIC AT THE END OF PAGE 5 -->
+            <div class="music-section fade-in">
+                <h2 class="music-title">Celebration Music</h2>
+                <p class="music-subtitle">
+                    As we celebrate our new beginning, let this music fill the air with joy, hope, and love for what's to come.
+                </p>
+                <div class="youtube-player">
+                    <iframe
+                        width="100%"
+                        height="200"
+                        src="https://www.youtube.com/embed/P2r7LoytBfo"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div id="nextPageButton" style="display: none;">
+                    <button class="next-btn" onclick="nextPage()">
+                        My Final Promise <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 6: Final Message (VERY LONG) -->
+    <section class="page final-page" id="page6">
+        <div class="page-content">
+            <div class="final-message fade-in">
+                <h1 class="final-title">My Promise to You</h1>
+                
+                <div style="background: rgba(233, 30, 99, 0.1); padding: 30px; border-radius: 20px; margin: 40px 0; border-left: 5px solid #e91e63;">
+                    <p class="final-text" style="color: #e91e63; font-style: italic; text-align: center;">
+                        "In a world of temporary connections, I choose forever with you. In a life of uncertainties, I choose certainty in us."
+                    </p>
+                </div>
+                
+                <p class="final-text">
+                    Ayesha, this is my solemn promise to you: I will love you not just when it's easy, but especially when it's hard. I will choose you every single day, in every single way. I will be your constant in a changing world, your anchor in stormy seas, your home no matter where life takes us.
+                </p>
+                
+                <p class="final-text">
+                    I promise to work on myself - to grow from my mistakes, to learn from our challenges, and to become the person you deserve. I promise to listen more than I speak, to understand more than I judge, and to love more than I demand.
+                </p>
+                
+                <p class="final-text">
+                    I promise to cherish what we have - to never take your love for granted, to always appreciate your presence in my life, and to nurture our bond with the care it deserves. Our connection is my most precious possession, and I vow to protect it, honor it, and help it grow.
+                </p>
+                
+                <!-- Memory Box -->
+                <div class="memory-box">
+                    <h2 class="memory-title">Our 2026 Memory Box</h2>
+                    <p style="color: #666; margin-bottom: 25px; font-size: 1.4rem; text-align: center;">
+                        What memory do you want us to create together in 2026? Write it here, and let's make it happen.
+                    </p>
+                    <textarea class="memory-input" id="memoryInput" placeholder="I want us to... watch the sunrise together, learn something new together, travel somewhere together, or simply spend quality time..."></textarea>
+                    <button class="save-memory-btn" onclick="saveMemory()">
+                        <i class="fas fa-save"></i> Save This Memory For 2026
+                    </button>
+                    <p id="memorySaved" style="color: #4CAF50; margin-top: 20px; display: none; font-size: 1.4rem; text-align: center;">
+                        <i class="fas fa-check-circle"></i> Memory saved! We'll make this happen in 2026.
+                    </p>
+                </div>
+                
+                <p class="final-text" style="font-family: 'Dancing Script', cursive; font-size: 2.5rem; color: #e91e63; margin-top: 50px; text-align: center;">
+                    With all my love, today and always,
+                    <br>Forever yours
+                </p>
+                
+                <!-- FINAL MUSIC SECTION -->
+                <div class="music-section" style="margin: 80px auto 40px;">
+                    <h2 class="music-title">Our Song Will Always Play</h2>
+                    <p class="music-subtitle">
+                        Whenever you hear "Lakdi Ki Kathi", remember this moment. Remember these promises. Remember us. This song will always be our song - a reminder of love that's simple, pure, and true.
+                    </p>
+                    <div class="youtube-player">
+                        <iframe
+                            width="100%"
+                            height="250"
+                            src="https://www.youtube.com/embed/P2r7LoytBfo?autoplay=1"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                    <p style="margin-top: 30px; color: #666; font-size: 1.3rem; text-align: center;">
+                        <i class="fas fa-heart"></i> The music plays as my final gift to you - a melody that will always remind you of my love.
+                    </p>
+                </div>
+            </div>
+            
+            <button class="restart-btn" onclick="goToPage(1)">
+                <i class="fas fa-redo"></i> Read Again From The Beginning
+            </button>
+        </div>
+    </section>
+
+    <script>
+        // Create floating hearts
+        function createHearts() {
+            const container = document.getElementById('heartsContainer');
+            for (let i = 0; i < 30; i++) {
+                const heart = document.createElement('div');
+                heart.classList.add('heart');
+                heart.innerHTML = '❤';
+                heart.style.left = `${Math.random() * 100}%`;
+                heart.style.fontSize = `${Math.random() * 25 + 20}px`;
+                heart.style.animationDelay = `${Math.random() * 15}s`;
+                heart.style.opacity = `${Math.random() * 0.5 + 0.3}`;
+                container.appendChild(heart);
+            }
+        }
+        
+        // Update page indicator
+        function updatePageIndicator() {
+            document.getElementById('pageIndicator').textContent = `Page ${currentPage} of ${totalPages}`;
+        }
+        
+        // Page 2 - Interactive Heart
+        let heartClickedCount = 0;
+        function heartClicked() {
+            const heart = document.getElementById('interactiveHeart');
+            const message = document.getElementById('heartMessage');
+            
+            heartClickedCount++;
+            
+            if (heartClickedCount === 1) {
+                heart.innerHTML = '<i class="fas fa-heartbeat"></i>';
+                heart.style.background = 'linear-gradient(45deg, #e91e63, #c2185b)';
+                heart.style.transform = 'scale(1.3) rotate(15deg)';
+                message.innerHTML = 'Thank you! My heart beats only for you ❤️';
+                message.style.color = '#e91e63';
+                message.style.fontWeight = 'bold';
+                
+                // Create extra hearts
+                for (let i = 0; i < 8; i++) {
+                    setTimeout(() => {
+                        const extraHeart = document.createElement('div');
+                        extraHeart.innerHTML = '❤';
+                        extraHeart.style.position = 'fixed';
+                        extraHeart.style.left = `${Math.random() * 100}%`;
+                        extraHeart.style.top = `${Math.random() * 100}%`;
+                        extraHeart.style.fontSize = '40px';
+                        extraHeart.style.color = '#ff4081';
+                        extraHeart.style.zIndex = '1000';
+                        extraHeart.style.animation = 'floatUp 3s ease forwards';
+                        document.body.appendChild(extraHeart);
+                        
+                        setTimeout(() => {
+                            extraHeart.remove();
+                        }, 3000);
+                    }, i * 200);
+                }
+            }
+        }
+        
+        // Page 3 - Forgive Cards
+        let forgiveCount = 0;
+        function forgiveCard(cardNum) {
+            const forgiveText = document.getElementById(`forgive${cardNum}`);
+            const card = forgiveText.parentElement;
+            
+            if (!forgiveText.style.display || forgiveText.style.display === 'none') {
+                forgiveText.style.display = 'block';
+                card.style.borderTop = '12px solid #4CAF50';
+                card.style.background = 'linear-gradient(135deg, #f1f8e9, #e8f5e9)';
+                card.style.transform = 'translateY(-10px)';
+                forgiveCount++;
+                
+                if (forgiveCount === 3) {
+                    document.getElementById('forgiveAllMessage').style.display = 'block';
+                    
+                    // Celebration effect
+                    for (let i = 0; i < 10; i++) {
+                        setTimeout(() => {
+                            createFloatingHeart();
+                        }, i * 150);
+                    }
+                }
+            }
+        }
+        
+        // Page 4 - Importance Cards
+        function importanceCardClicked(cardNum) {
+            const cards = document.querySelectorAll('.importance-card');
+            const card = cards[cardNum - 1];
+            
+            card.style.transform = 'translateY(-15px) rotate(5deg)';
+            card.style.boxShadow = '0 25px 50px rgba(106, 17, 203, 0.4)';
+            
+            setTimeout(() => {
+                card.style.transform = 'translateY(-15px) rotate(3deg)';
+            }, 300);
+        }
+        
+        // Love Meter
+        let loveLevel = 0;
+        function fillLoveMeter(amount) {
+            const fill = document.getElementById('loveFill');
+            const text = document.getElementById('meterText');
+            
+            loveLevel = Math.min(100, loveLevel + amount);
+            fill.style.width = loveLevel + '%';
+            
+            if (loveLevel >= 100) {
+                text.innerHTML = 'You ARE my everything! My universe revolves around you! ❤️❤️❤️';
+                text.style.color = '#e91e63';
+                text.style.fontWeight = 'bold';
+                text.style.fontSize = '1.8rem';
+                
+                // Grand celebration effect
+                for (let i = 0; i < 15; i++) {
+                    setTimeout(() => {
+                        createFloatingHeart();
+                    }, i * 100);
+                }
+                
+                // Change button colors
+                document.querySelectorAll('.fill-btn').forEach(btn => {
+                    btn.style.background = '#e91e63';
+                });
+            } else if (loveLevel >= 75) {
+                text.innerHTML = 'You mean the entire world to me! My sun, my moon, my stars! ❤️❤️';
+                text.style.color = '#e91e63';
+            } else if (loveLevel >= 50) {
+                text.innerHTML = 'You mean more than words can express! You\'re my happiness! ❤️';
+                text.style.color = '#e91e63';
+            } else if (loveLevel >= 25) {
+                text.innerHTML = 'You\'re incredibly important to me! You matter so much!';
+                text.style.color = '#6a11cb';
+            }
+        }
+        
+        function createFloatingHeart() {
+            const heart = document.createElement('div');
+            heart.innerHTML = '❤';
+            heart.style.position = 'fixed';
+            heart.style.left = `${Math.random() * 100}%`;
+            heart.style.top = `${Math.random() * 100}%`;
+            heart.style.fontSize = `${Math.random() * 40 + 25}px`;
+            heart.style.color = '#ff4081';
+            heart.style.zIndex = '1000';
+            heart.style.pointerEvents = 'none';
+            heart.style.animation = 'floatUp 3s ease forwards';
+            document.body.appendChild(heart);
+            
+            setTimeout(() => {
+                heart.remove();
+            }, 3000);
+        }
+        
+        // Page 5 - Cake Cutting with HAND
+        let isDragging = false;
+        let hasCutCake = false;
+        const knife = document.getElementById('knifeContainer');
+        const cutLine = document.getElementById('cutLine');
+        const flame = document.getElementById('flame');
+        
+        // Make knife draggable
+        knife.addEventListener('mousedown', startDragging);
+        knife.addEventListener('touchstart', startDraggingTouch);
+        
+        function startDragging(e) {
+            isDragging = true;
+            document.addEventListener('mousemove', dragKnife);
+            document.addEventListener('mouseup', stopDragging);
+            knife.style.cursor = 'grabbing';
+        }
+        
+        function startDraggingTouch(e) {
+            isDragging = true;
+            e.preventDefault();
+            document.addEventListener('touchmove', dragKnifeTouch);
+            document.addEventListener('touchend', stopDragging);
+            knife.style.cursor = 'grabbing';
+        }
+        
+        function dragKnife(e) {
+            if (!isDragging || hasCutCake) return;
+            
+            const container = document.querySelector('.cake-container');
+            const rect = container.getBoundingClientRect();
+            
+            // Calculate position relative to cake container
+            let x = e.clientX - rect.left;
+            let y = e.clientY - rect.top;
+            
+            // Constrain to cake area
+            x = Math.max(60, Math.min(rect.width - 60, x));
+            y = Math.max(60, Math.min(rect.height - 60, y));
+            
+            // Move knife
+            knife.style.left = x + 'px';
+            knife.style.top = y + 'px';
+            
+            // Show cut line when knife is over cake
+            if (x > 120 && x < 280 && y > 100 && y < 250) {
+                cutLine.style.display = 'block';
+                cutLine.style.left = x + 'px';
+                cutLine.style.height = '300px';
+                
+                // Check if cut is complete (knife moved across cake)
+                if (x > 180 && x < 220) {
+                    completeCakeCut();
+                }
+            } else {
+                cutLine.style.display = 'none';
+            }
+        }
+        
+        function dragKnifeTouch(e) {
+            if (!isDragging || hasCutCake) return;
+            
+            const container = document.querySelector('.cake-container');
+            const rect = container.getBoundingClientRect();
+            const touch = e.touches[0];
+            
+            let x = touch.clientX - rect.left;
+            let y = touch.clientY - rect.top;
+            
+            x = Math.max(60, Math.min(rect.width - 60, x));
+            y = Math.max(60, Math.min(rect.height - 60, y));
+            
+            knife.style.left = x + 'px';
+            knife.style.top = y + 'px';
+            
+            if (x > 120 && x < 280 && y > 100 && y < 250) {
+                cutLine.style.display = 'block';
+                cutLine.style.left = x + 'px';
+                cutLine.style.height = '300px';
+                
+                if (x > 180 && x < 220) {
+                    completeCakeCut();
+                }
+            } else {
+                cutLine.style.display = 'none';
+            }
+        }
+        
+        function stopDragging() {
+            isDragging = false;
+            document.removeEventListener('mousemove', dragKnife);
+            document.removeEventListener('touchmove', dragKnifeTouch);
+            document.removeEventListener('mouseup', stopDragging);
+            document.removeEventListener('touchend', stopDragging);
+            knife.style.cursor = 'grab';
+        }
+        
+        function completeCakeCut() {
+            if (hasCutCake) return;
+            
+            hasCutCake = true;
+            
+            // Hide flame (blow out candle)
+            flame.style.opacity = '0';
+            flame.style.transition = 'opacity 0.5s';
+            
+            // Show cut line animation
+            cutLine.style.animation = 'cutAnimation 1.5s ease forwards';
+            cutLine.style.background = 'rgba(255, 0, 0, 0.6)';
+            
+            // Show success message
+            const messageDiv = document.getElementById('cakeCutMessage');
+            messageDiv.style.display = 'block';
+            
+            // Show next page button
+            document.getElementById('nextPageButton').style.display = 'block';
+            
+            // Play celebration sound
+            playCelebrationSound();
+            
+            // Create grand confetti
+            createConfetti();
+        }
+        
+        function playCelebrationSound() {
+            // Create a simple celebration sound using Web Audio API
+            try {
+                const audioContext = new (window.AudioContext || window.webkitAudioContext)();
+                const oscillator = audioContext.createOscillator();
+                const gainNode = audioContext.createGain();
+                
+                oscillator.connect(gainNode);
+                gainNode.connect(audioContext.destination);
+                
+                // Play a happy melody
+                oscillator.frequency.setValueAtTime(523.25, audioContext.currentTime); // C5
+                oscillator.frequency.setValueAtTime(659.25, audioContext.currentTime + 0.1); // E5
+                oscillator.frequency.setValueAtTime(783.99, audioContext.currentTime + 0.2); // G5
+                oscillator.frequency.setValueAtTime(1046.50, audioContext.currentTime + 0.3); // C6
+                
+                gainNode.gain.setValueAtTime(0.3, audioContext.currentTime);
+                gainNode.gain.exponentialRampToValueAtTime(0.01, audioContext.currentTime + 0.8);
+                
+                oscillator.start();
+                oscillator.stop(audioContext.currentTime + 0.8);
+            } catch (e) {
+                console.log("Audio context not supported");
+            }
+        }
+        
+        function createConfetti() {
+            const colors = ['#e91e63', '#6a11cb', '#2575fc', '#ffcc00', '#4CAF50', '#ff9800', '#9c27b0'];
+            const container = document.getElementById('heartsContainer');
+            
+            for (let i = 0; i < 150; i++) {
+                const confetti = document.createElement('div');
+                confetti.classList.add('heart');
+                confetti.innerHTML = ['❤', '✨', '🎉', '🎊', '🥳', '🎂', '🌟'][Math.floor(Math.random() * 7)];
+                confetti.style.left = `${Math.random() * 100}%`;
+                confetti.style.fontSize = `${Math.random() * 30 + 20}px`;
+                confetti.style.color = colors[Math.floor(Math.random() * colors.length)];
+                confetti.style.animation = `floatUp ${Math.random() * 4 + 3}s linear forwards`;
+                container.appendChild(confetti);
+                
+                setTimeout(() => {
+                    if (confetti.parentNode) confetti.remove();
+                }, 7000);
+            }
+        }
+        
+        // Page 6 - Save Memory
+        function saveMemory() {
+            const memoryInput = document.getElementById('memoryInput');
+            const memorySaved = document.getElementById('memorySaved');
+            
+            if (memoryInput.value.trim() === '') {
+                alert('Please write a memory first! Think of something beautiful we can do together in 2026.');
+                return;
+            }
+            
+            memorySaved.style.display = 'block';
+            memoryInput.disabled = true;
+            
+            // Save to localStorage
+            localStorage.setItem('ayeshaMemory2026', memoryInput.value);
+            
+            // Create a floating thank you message
+            const thankYou = document.createElement('div');
+            thankYou.innerHTML = '<i class="fas fa-heart"></i> Memory Saved for 2026! <i class="fas fa-heart"></i>';
+            thankYou.style.position = 'fixed';
+            thankYou.style.top = '50%';
+            thankYou.style.left = '50%';
+            thankYou.style.transform = 'translate(-50%, -50%)';
+            thankYou.style.background = 'linear-gradient(45deg, #4CAF50, #8BC34A)';
+            thankYou.style.color = 'white';
+            thankYou.style.padding = '30px 60px';
+            thankYou.style.borderRadius = '20px';
+            thankYou.style.zIndex = '10000';
+            thankYou.style.fontSize = '2rem';
+            thankYou.style.boxShadow = '0 20px 50px rgba(0,0,0,0.5)';
+            thankYou.style.textAlign = 'center';
+            thankYou.style.border = '5px solid white';
+            document.body.appendChild(thankYou);
+            
+            // Create floating hearts around message
+            for (let i = 0; i < 20; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.innerHTML = '❤';
+                    heart.style.position = 'fixed';
+                    heart.style.left = `${Math.random() * 100}%`;
+                    heart.style.top = `${Math.random() * 100}%`;
+                    heart.style.fontSize = '40px';
+                    heart.style.color = '#ff4081';
+                    heart.style.zIndex = '9999';
+                    heart.style.animation = 'floatUp 2s ease forwards';
+                    document.body.appendChild(heart);
+                    
+                    setTimeout(() => heart.remove(), 2000);
+                }, i * 100);
+            }
+            
+            setTimeout(() => {
+                thankYou.style.opacity = '0';
+                thankYou.style.transition = 'opacity 1s';
+                setTimeout(() => thankYou.remove(), 1000);
+            }, 3000);
+        }
+        
+        // Page navigation system
+        let currentPage = 1;
+        const totalPages = 6;
+        
+        function goToPage(pageNum) {
+            if (pageNum < 1) pageNum = 1;
+            if (pageNum > totalPages) pageNum = totalPages;
+            
+            // Hide current page
+            document.getElementById(`page${currentPage}`).classList.remove('active');
+            
+            // Show new page
+            currentPage = pageNum;
+            document.getElementById(`page${currentPage}`).classList.add('active');
+            
+            // Scroll to top
+            window.scrollTo(0, 0);
+            
+            // Update page indicator
+            updatePageIndicator();
+            
+            // Update navigation buttons
+            document.getElementById('prevBtn').style.display = currentPage === 1 ? 'none' : 'flex';
+            document.getElementById('nextBtn').style.display = currentPage === totalPages ? 'none' : 'flex';
+            
+            // Add fade-in animation to elements
+            setTimeout(() => {
+                const elements = document.querySelectorAll(`#page${currentPage} .fade-in`);
+                elements.forEach(el => {
+                    el.style.animation = 'none';
+                    setTimeout(() => {
+                        el.style.animation = 'fadeIn 1s ease forwards';
+                    }, 10);
+                });
+            }, 100);
+        }
+        
+        function nextPage() {
+            goToPage(currentPage + 1);
+        }
+        
+        function prevPage() {
+            goToPage(currentPage - 1);
+        }
+        
+        // Keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight' || e.key === ' ') nextPage();
+            if (e.key === 'ArrowLeft') prevPage();
+        });
+        
+        // Initialize
+        window.onload = function() {
+            createHearts();
+            
+            // Add fade-in animation
+            document.querySelectorAll('.fade-in').forEach(el => {
+                el.style.animation = 'fadeIn 1s ease forwards';
+            });
+            
+            // Start on page 1
+            goToPage(1);
+            
+            // Load saved memory if exists
+            const savedMemory = localStorage.getItem('ayeshaMemory2026');
+            if (savedMemory) {
+                document.getElementById('memoryInput').value = savedMemory;
+            }
+            
+            // Hide next button on page 1
+            document.getElementById('prevBtn').style.display = 'none';
+        };
+    </script>
+</body>
+</html>
